@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🔐 Admin Login</h2>
+
+<div class="booking-form">
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button id="loginBtn">Login</button>
+</div>
+
+<!-- Hidden until login -->
+<div id="resetSection" style="display:none;">
+  <h3>Reset Tickets</h3>
+  <p id="showInfo"></p>
+  <button id="resetTicketsBtn">Reset Tickets</button>
+</div>
+
+<p id="errorMsg" style="color:red;"></p>
+
+<script src="admin.js"></script>
+</body>
+</html>

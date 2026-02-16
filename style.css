@@ -1,0 +1,104 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #222;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.movie-container {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+select, input {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+}
+
+.container {
+  perspective: 1000px;
+  margin-bottom: 30px;
+}
+
+.screen {
+  background: #fff;
+  height: 70px;
+  width: 100%;
+  margin: 15px 0;
+  transform: rotateX(-45deg);
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}
+
+.row-label {
+  width: 30px;
+  margin-right: 10px;
+  color: #6feaf6;
+}
+
+.seat {
+  background-color: green;
+  height: 25px;
+  width: 25px;
+  margin: 3px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.seat.selected,
+.seat.demo-selected {
+  background-color: red;
+}
+
+.seat.occupied {
+  background-color: white;
+  cursor: not-allowed;
+}
+
+.showcase {
+  display: flex;
+  justify-content: space-between;
+  width: 350px;
+  padding: 10px;
+  list-style: none;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #6feaf6;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+p.text span{
+  color:#4CAF50;
+  font-weight: bold;
+}
+
+
+.success {
+  display: none;
+  background: #4CAF50;
+  padding: 15px;
+  margin-top: 15px;
+}
+.booking-form {
+  display: flex;
+  flex-direction: column;   /* 👈 this makes buttons go to next line */
+  align-items: center;
+  gap: 12px;                /* space between buttons */
+  margin-top: 15px;
+}

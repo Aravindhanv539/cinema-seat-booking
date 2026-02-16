@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cinema Seat Booking</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>🎟️ Cinema Booking</h1>
+
+  <div class="movie-container">
+    <label>Pick a Screen:</label>
+    <select id="screen">
+      <option value="1">Screen 1 - Avengers: Endgame</option>
+      <option value="2">Screen 2 - Joker</option>
+      <option value="3">Screen 3 - Toy Story 4</option>
+      <option value="4">Screen 4 - Lion King</option>
+    </select>
+
+    <label>Select Time:</label>
+    <select id="time">
+      <option>11:00 AM</option>
+      <option>2:30 PM</option>
+      <option>6:00 PM</option>
+      <option>9:30 PM</option>
+    </select>
+
+    <label>Select Date:</label>
+    <input type="date" id="date" />
+  </div>
+
+  <div id="selectedInfo"></div>
+
+  <ul class="showcase">
+    <li><div class="seat"></div><small>Available</small></li>
+    <li><div class="seat demo-selected"></div><small>Selected</small></li>
+    <li><div class="seat occupied"></div><small>Occupied</small></li>
+  </ul>
+
+  <div class="container" id="seat-container">
+    <div class="screen"></div>
+  </div>
+
+  <p class="text">
+    You have selected <span id="count">0</span> seat(s) for a price ₹<span id="total">0</span>
+  </p>
+
+  <div class="booking-form">
+    <input type="tel" id="mobile" placeholder="Enter mobile number" maxlength="10" />
+    <button id="bookBtn">Book Now</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+
+  <div class="success" id="successMessage">
+    ✅ Booking confirmed!
+  </div>
+
+  <!-- Link JS -->
+  <script src="script.js"defer></script>
+</body>
+</html>
