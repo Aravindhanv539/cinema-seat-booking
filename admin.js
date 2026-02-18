@@ -63,10 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
           `Screen: ${screen} | Time: ${time} | Date: ${date} (Reset Done)`;
       }
 
-      // optional — clear storage after reset
-      // localStorage.removeItem("bookingScreen");
-      // localStorage.removeItem("bookingTime");
-      // localStorage.removeItem("bookingDate");
+      
     })
     .catch(err => {
       alert("Error resetting tickets: " + err.message);
@@ -76,35 +73,3 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
 });
-
-
-/*resetTicketsBtn.addEventListener("click", () => {
-  const screen = localStorage.getItem("bookingScreen");
-  const time = localStorage.getItem("bookingTime");
-  const date = localStorage.getItem("bookingDate");
-
-  if (!screen || !time || !date) {
-    alert("Booking details not found. Cannot reset tickets.");
-    return;
-  }
-
-  fetch(`http://localhost:8080/api/bookings/reset?screen=${screen}&time=${encodeURIComponent(time)}&date=${date}`, {
-    method: "DELETE"
-  })
-    .then(response => {
-      if (!response.ok) throw new Error("Failed to reset tickets");
-      return response.text();
-    })
-    .then(data => {
-      alert("Tickets reset successfully!");
-      showInfo.innerText = `Screen: ${screen} | Time: ${time} | Date: ${date} (Reset Done)`;
-
-      // Optional: Clear booking info after reset
-      // localStorage.removeItem("bookingScreen");
-      // localStorage.removeItem("bookingTime");
-      // localStorage.removeItem("bookingDate");
-    })
-    .catch(err => {
-      alert("Error resetting tickets: " + err.message);
-    });
-});*/
